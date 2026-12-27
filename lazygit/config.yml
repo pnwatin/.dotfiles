@@ -6,6 +6,8 @@ notARepository: "skip"
 promptToReturnFromSubprocess: false
 git:
   overrideGpg: true
+  diffRenderers:
+  - type: rawGit
 gui:
   nerdFontsVersion: "3"
   showRandomTip: false
